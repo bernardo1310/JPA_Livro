@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src/main/java"/>
+	<classpathentry kind="con" path="org.eclipse.jst.server.core.container/org.eclipse.jst.server.tomcat.runtimeTarget/Apache Tomcat v11.0">
+		<attributes>
+			<attribute name="owner.project.facets" value="jst.web"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.web.container"/>
+	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.module.container"/>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/mysql-connector-j-9.3.0.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Downloads/jstl-1.2.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Downloads/jakarta.servlet.jsp.jstl-api-3.0.0.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Downloads/jakarta.servlet.jsp.jstl-3.0.0.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/angus-activation.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/angus-mail.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/antlr4-runtime.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/avro.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/checker-qual.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/commonj.sdo_2.1.1.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/commons-compress.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/eclipselink_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/error_prone_annotations.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/exception-annotation-processor.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/glassfish-corba-csiv2-idl.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/glassfish-corba-internal-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/glassfish-corba-omgapi.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/glassfish-corba-orb.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/gmbal.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/guava.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/j2objc-annotations.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jackson-annotations.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jackson-core.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jackson-core-asl.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jackson-databind.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jackson-mapper-asl.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.activation-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.annotation-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.el-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.enterprise.cdi-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.enterprise.lang-model.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.inject-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.interceptor-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.jms-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.json-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.mail-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.persistence-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.resource-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.servlet-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.transaction-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.validation-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.ws.rs-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jakarta.xml.bind-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jaxb-core.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jaxb-xjc.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jboss-logging.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jcl-over-slf4j.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/jsr305.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/management-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/maven-resolver-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/maven-resolver-impl.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/maven-resolver-spi.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/maven-resolver-util.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/mongo-java-driver.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/oracle-nosql-client.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.apache.felix.framework.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.asm_9.8.0.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.bundles.other_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.corba_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.core.test.framework_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.core_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.dbws.builder_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.dbws_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.extension_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.jpa.jpql_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.jpa.modelgen.processor_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.jpa.test.framework_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.jpa_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.jpars.server_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.jpars_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.json_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.moxy.utils.xjc_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.moxy_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.nosql_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.oracle.nosql_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.oracle_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.oracleddlparser_3.0.1.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.parent_4.0.7.v202506180513.zip">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.sdo_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.eclipse.persistence.utils.rename_4.0.7.v202506180513.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/org.osgi.core.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/paranamer.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/parsson.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/pfl-basic.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/pfl-basic-tools.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/pfl-dynamic.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/pfl-tf.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/pfl-tf-tools.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/reactive-streams.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/slf4j-api.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/snappy-java.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/tinybundles.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/wsdl4j.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/bernardo.coelho/Documents/Dev_web2/Ex_JPA/lib/xz.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="output" path="build/classes"/>
+</classpath>
